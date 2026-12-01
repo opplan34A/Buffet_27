@@ -19,3 +19,11 @@ print()
 
 name = input("Please enter the name of the bday person: ")
 hB2UName(name)
+
+hB2U()
+print ()
+print ()
+
+userinputyorn = input ("Have you played an Ace Combat game?")
+
+
