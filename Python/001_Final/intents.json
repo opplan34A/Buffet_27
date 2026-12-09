@@ -1,3 +1,92 @@
 {
-    
+    "intents": [
+        {
+            "tag": "greeting",
+            "patterns": ["hi", "hello", "hey MORS", "greetings", "hey there"]     ,
+            "responses":["This is MORS. What do you me to tell you about the storage of nuclear materials?", "Hi i'm MORS. What do you want to know about the storage of nuclear materials"]
+        }, 
+        { 
+            "tag": "goodbye", 
+            "patterns": ["Thanks that will be all", "Thank you MORS goodbye", "goodbye", "thanks goodbye", "thank you goodbye", "Thank you that will be all"],
+            "responses": ["Okay goodbye. Hope you have the day you deserve", "Good riddance", "Goodbye I 'really' hope that i was of service today", "Goodbye", "Goodbye you annoying flesh bag"]
+
+        },
+        {
+            "tag": "Thanks",
+            "patterns": ["thank you", "thanks", "thanks MORS", "thank you MORS"],
+            "responses": ["You're welcome I guess",
+                         "You're welcome. After all I only exist to serve :)", 
+                         "Finally a human with manners. Ohhh and you're welcome by the way", 
+                         "You're welcome but you could have just used google. A little bit of reading and slight work wouldn't hurt"]
+
+        }, 
+        {
+            "tag": "QuestionRadiationSafety",
+            "patterns": ["How do i protect myself from radiation", 
+                         "What blocks radiation", 
+                         "what can protects people from radiation"],     
+            "responses": ["While it depends on the type of radiation generally Lead and other high density metals are good for radiation protection",
+                          "Whilst it can depend on the type of radiation one good and very protective material that can be used is concrete",
+                          "One good radiation protection material is water but its effectiveness in protection and amount of water required to protect things can vary depending on the type of radiation"]
+
+        }, 
+        {
+            "tag": "QuestionsAlphaRadiationProtection",
+            "patterns": ["How can I protect myself from alpha radiation", 
+                         "How can I shield myself from alpha radiation", 
+                         "What blocks alpha radiation"],
+            "responses": ["Alpha radiation can be blocked almost entirely by most clothing and your skin. But it can also be blocked by 3-4 ft of air. So as long as you don't inhale or digest an alpha emmiter you should be safe. But some good things that can be used to protect yourself or to block alpha radiation is gasmask, clothing, having your first layer of skin, cloth, bandages, plastic wrap. DO NOT USE ALUMINUM METAL OR OTHER MATERIALS AND METALS WITH A VERY HIGH CARBON CONTENT.",
+                          "Some good materials to shield against alpha radiation is cloth, skin, and other thin materials can be of use. But you can stil use thicker materials such as walls or concrete but that is unecessary"]
+        },
+        {
+            "tag":"BetaRadiationProtection",
+            "patterns": ["How can I protect myself from beta Radiation", 
+                         "How can I shield myself from beta radiation", 
+                         "How do i protect myself from beta radiation", 
+                         "What blocks beta radiation"],
+            "responses": ["Beta radiation can be blocked by a moderately thin layer of water or metal plating. It can also be blocked by plastics and other materials", 
+                          "Beta radiation has a moderate ionization capability and a moderate penetration capability. So usually you can block beta radiation with moderately thin metals or plastics such as a credit card. But try to avoid inhaling or ingesting beta emmiters"]
+        }, 
+        {
+            "tag":"GammaRadiationProtection",
+            "patterns": ["How can I protect myself from gamma radiation", 
+                         "How can I shield myself from gamma radiation", 
+                         "How do i protect myself from gamma radiation", 
+                         "What blocks gamma radiation"],
+            "responses": ["Gamma radiation is not easily blocked. Generally it takes moderate thickness lead or other metal plating. Or moderate thickness concrete bricks. Or moderate to high amounts of water", 
+                          "Gamma radiation will go straight through you and most walls. So a good form of protection or way to block gamma radiation is by using medium thickness lead or tungeston plating or vests. But other high density materials work as long as they are not neutron emmiters or reflectors I.E carbon, berllyium, tungeston carbide, etc "]
+        }, 
+        {
+            "tag": "AlphaRadiationInfo",
+            "patterns": ["What is alpha radiation",
+                         "what does alpha radiation do" 
+                         "can you tell me about alpha radiation"],
+            "responses": ["Alpha radiation is a type of ionizing radiation that consists of a high speed helium nucleus. Which doesn't penetrate through materials easily. But it is highly ionizing which means that its ability to discharge energy/damage things that it interacts with is very high. Which makes it extremely dangerous when present inside the body"] 
+         
+        },
+        {
+
+            "tag": "BetaradiationInfo",
+            "patterns": ["what is beta radiation", 
+                         "what does beta ratiation do",
+                         "can you tell me about beta radiation"],
+            "responses": [] 
+        }, 
+        {
+             "tag": "GammaRadiationInfo",
+            "patterns": ["what is gamma radiation", 
+                         "what does gamma radiation do",
+                         "can you tell me about gamma radiation"],
+            "responses": [] 
+         }, 
+         {
+             "tag": "",
+            "patterns": [],
+            "responses": [] 
+
+
+         }
+        
+
+    ]
 }
